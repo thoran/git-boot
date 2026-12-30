@@ -1,5 +1,13 @@
 # git-boot/CHANGELOG
 
+## 20261230
+
+0.16.8: ~ Gemfile: sym is taken from a fork which loads on Ruby 4.1.
+
+1. ~ Gemfile: gem 'sym' --> gem 'sym', github: 'thoran/kigster---sym', branch: 'ruby-4.1-wrapper-struct'. sym 3.0.2, the newest release, raises a TypeError upon being required on Ruby 4.1, and the fix is in https://github.com/kigster/sym/pull/34, which is unmerged.
+2. ~ TODO.txt: + 5, that the line goes back to gem 'sym' once a release of sym carries the fix.
+3. ~ bin/git-boot: /0.16.7/0.16.8/, and the date.
+
 ## 20261029
 
 0.16.7: ~ main(): the switches are parsed before create_local_repo, so as --help or an unknown switch stops before the directory is touched.
